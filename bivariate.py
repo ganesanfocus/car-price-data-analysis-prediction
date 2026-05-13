@@ -35,8 +35,6 @@ class Bivariate:
 
         return result
 
-    # Categorical vs Categorical Relationship
-    # Categorical vs Categorical Relationship
     def categorical_relationship(self, dataset, col1, col2):
         contingency_table = pd.crosstab(
             dataset[col1],
