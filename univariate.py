@@ -97,7 +97,7 @@ class Univariate:
         return descriptive, lesser_outliers, greater_outliers
     
 
-    def replace_lesser_outlier(dataset, descriptive, lesser_outliers):
+    def replace_lesser_outlier(self, dataset, descriptive, lesser_outliers):
         # Lower capping
         for item in lesser_outliers:
             col = item["column"]
@@ -107,7 +107,7 @@ class Univariate:
 
         return descriptive
 
-    def replace_greater_outlier(dataset, descriptive, greater_outliers):
+    def replace_greater_outlier(self, dataset, descriptive, greater_outliers):
         # Upper capping
         for item in greater_outliers:
             col = item["column"]
